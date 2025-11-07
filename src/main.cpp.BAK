@@ -1,0 +1,12 @@
+#include <Arduino.h>
+
+void setup()
+{
+ Serial0.begin(115200);
+ Serial0.println("UART0 active!");
+}
+void loop()
+{
+ Serial0.println("Hello, World!");
+ delay(1000);
+}
